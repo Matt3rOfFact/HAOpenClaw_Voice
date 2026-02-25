@@ -1,0 +1,11 @@
+{
+  "domain": "openclaw_voice",
+  "name": "OpenClaw Voice",
+  "version": "1.0.0",
+  "codeowners": ["@Matt3rOfFact"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/Matt3rOfFact/HAOpenClaw_Voice",
+  "iot_class": "local_polling",
+  "requirements": ["aiohttp"]
+}
